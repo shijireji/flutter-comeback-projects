@@ -36,29 +36,49 @@ class _MyHomePageState extends State<MyHomePage> {
 
         title: Text(widget.title),
       ),
-      body: Column(
-        mainAxisAlignment: MainAxisAlignment.start,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Padding(
-            padding: const EdgeInsets.only(bottom: 18),
-            child: Text(
-              'Flutter comeback ',
-              style: TextStyle(fontSize: 24, color: Colors.blue),
+      body: Padding(
+        padding: const EdgeInsets.all(8.0),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.start,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const CircleAvatar(radius: 25, child: Icon(Icons.person)),
+            const SizedBox(width: 25),
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'Shiji Easow',
+                  style: TextStyle(
+                    color: Colors.blue,
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                Text('Flutter Developer', style: TextStyle(color: Colors.grey)),
+                Text('3 Years Experience'),
+              ],
             ),
-          ),
-         Container(
-  padding: EdgeInsets.all(10),
-  margin: EdgeInsets.symmetric(vertical: 6),
-  decoration: BoxDecoration(
-    color: Colors.blue.shade100,
-    borderRadius: BorderRadius.circular(8),
-  ),
-  child: Text("Flutter"),
-),
-          Text('[Dart]'),
-          Text('[UI Design]'),
-        ],
+            // Padding(
+            //   padding: const EdgeInsets.only(bottom: 18),
+            //   child: Text(
+            //     'Flutter comeback ',
+            //     style: TextStyle(fontSize: 24, color: Colors.blue),
+            //   ),
+            // ),
+            //          Container(
+            //   padding: EdgeInsets.all(10),
+            //   margin: EdgeInsets.symmetric(vertical: 6),
+            //   decoration: BoxDecoration(
+            //     color: Colors.blue.shade100,
+            //     borderRadius: BorderRadius.circular(8),
+            //   ),
+            //   child: Text("Flutter"),
+            // ),
+            //           Text('[Dart]'),
+            //           Text('[UI Design]'),
+          ],
+        ),
       ),
     );
   }
